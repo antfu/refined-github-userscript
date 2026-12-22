@@ -1,4 +1,4 @@
-# Refined GitHub Userscript
+# Anthony's Refined GitHub Userscript
 
 All-in-one modular GitHub userscript combining **Image Lightbox**, **Refined Notifications**, and **Last Read Indicator**.
 
