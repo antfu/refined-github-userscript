@@ -1,0 +1,50 @@
+{
+  "name": "refined-github-userscript",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.29.1",
+  "description": "All-in-one GitHub userscript combining Image Lightbox, Refined Notifications, and Last Read Indicator.",
+  "author": "Anthony Fu <anthonyfu117@hotmail.com>",
+  "license": "MIT",
+  "funding": "https://github.com/sponsors/antfu",
+  "homepage": "https://github.com/antfu/refined-github-userscript#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antfu/refined-github-userscript.git"
+  },
+  "bugs": "https://github.com/antfu/refined-github-userscript/issues",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "lint": "eslint --cache .",
+    "typecheck": "tsc --noEmit",
+    "knip": "knip",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "ci": "pnpm run lint && pnpm run typecheck && pnpm run knip && pnpm run test && pnpm run build",
+    "release": "bumpp -x \"pnpm run build\" --all",
+    "prepare": "git config core.hooksPath .githooks && simple-git-hooks"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "bumpp": "catalog:dev",
+    "eslint": "catalog:dev",
+    "eslint-plugin-slop": "catalog:dev",
+    "eslint-plugin-sonarjs": "catalog:dev",
+    "happy-dom": "catalog:dev",
+    "knip": "catalog:dev",
+    "nano-staged": "catalog:dev",
+    "simple-git-hooks": "catalog:dev",
+    "tsdown": "catalog:dev",
+    "typescript": "catalog:dev",
+    "vitest": "catalog:dev"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm run ci && pnpx nano-staged"
+  },
+  "nano-staged": {
+    "*": "eslint --fix --no-warn-ignored"
+  }
+}

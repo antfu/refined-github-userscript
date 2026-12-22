@@ -1,0 +1,16 @@
+*.log
+*.tgz
+.cache
+.DS_Store
+.eslintcache
+.githooks
+.idea
+.env
+.temp
+cache
+coverage
+dist
+logs
+node_modules
+skills/npm-*
+temp
