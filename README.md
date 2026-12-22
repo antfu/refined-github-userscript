@@ -3,7 +3,7 @@
 All-in-one modular GitHub userscript combining **Image Lightbox**, **Refined Notifications**, and **Last Read Indicator**.
 
 <p>
-  <a href="https://raw.githubusercontent.com/antfu/refined-github-userscript/main/index.user.js"><strong>Install Userscript (1-click)</strong></a>
+  <a href="https://raw.githubusercontent.com/antfu/refined-github-userscript/main/index.user.js"><strong>Install Userscript</strong></a>
   · Works with <a href="https://www.tampermonkey.net/">Tampermonkey</a> and <a href="https://violentmonkey.github.io/">Violentmonkey</a>
 </p>
 
