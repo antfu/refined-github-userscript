@@ -9,7 +9,13 @@ All-in-one modular GitHub userscript combining **Image Lightbox**, **Refined Not
 
 ## Features
 
-Every feature can be toggled individually from your userscript manager menu (`Feature: ...`), along with its fine-grained options.
+Every feature is enabled by default and can be toggled individually from your userscript manager menu (`Feature: ...`), along with its fine-grained options.
+
+| Feature | Applies to | Description | Toggle |
+| --- | --- | --- | --- |
+| [**Image Lightbox**](#image-lightbox) | Pull Requests & Issues | Full-screen, keyboard-accessible image lightbox with per-comment gallery and smart breadcrumb titles | Enabled by default |
+| [**Refined Notifications**](#refined-notifications) | `/notifications` & notification shelf | Single-tab dedupe, auto-refresh, cleaner list, auto-mark-done rules, Quick Done FAB (`Alt/Option + X`), and optional previews | Enabled by default |
+| [**Last Read Indicator**](#last-read-indicator) | Issues, Pull Requests & Discussions | Tracks reading position and inserts a *"Last read until here"* divider with optional auto-scroll | Enabled by default |
 
 ### Image Lightbox
 
@@ -19,17 +25,6 @@ Click any image inside a Pull Request or Issue comment (`.markdown-body`) to ins
 - **Smart breadcrumb titles**: Automatically extracts context joined with ` · `, including the preceding heading (with trailing route/URL noise stripped), comparison table row labels and `<thead>` column headers (including `colspan`/`rowspan`), `<details><summary>`, `<figcaption>`, bold lead paragraphs, and descriptive `alt` text
 - **Accessible & non-intrusive**: `role="dialog"`, `aria-modal="true"`, `Tab`/`Shift+Tab` focus trap, `Esc` to close with focus restore, click-to-zoom, scroll lock, "Open in new tab", adaptive light/dark theme, and `cursor: zoom-in` on eligible images
 - **Non-hijack guards**: Ignores modifier/middle-clicks, linked non-image anchors (badges, doc links), emojis, avatars, and tiny icons
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/antfu/refined-github-userscript/screenshots/lightbox-dark.png" alt="Image Lightbox in dark mode" width="100%" />
-</p>
-
-<details>
-<summary>Light mode screenshot</summary>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/antfu/refined-github-userscript/screenshots/lightbox-light.png" alt="Image Lightbox in light mode" width="100%" />
-</p>
-</details>
 
 ### Refined Notifications
 
