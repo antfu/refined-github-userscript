@@ -6,7 +6,7 @@ import { LIGHTBOX_ACTIVE_CLASS, LIGHTBOX_STYLE_ID } from './constants'
 import { closeLightbox, handleImageClick } from './lightbox'
 import { IMAGE_LIGHTBOX_CSS } from './styles'
 
-const PR_OR_ISSUE_PATH_PATTERN = /^\/[^/]+\/[^/]+\/(?:pull|issues)\/\d+(?:\/.*)?$/
+const PR_OR_ISSUE_PATH_PATTERN = /^\/[^/]+\/[^/]+\/(?:(?:pull|issues)\/\d+(?:\/.*)?|issues\/new)$/
 
 export function isImageLightboxPage(url: URL): boolean {
   return PR_OR_ISSUE_PATH_PATTERN.test(url.pathname)
