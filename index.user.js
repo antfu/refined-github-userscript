@@ -1248,7 +1248,7 @@ html[data-color-mode='light'] .${LIGHTBOX_CLASS} {
 `;
 
 // src/features/image-lightbox/index.ts
-	const PR_OR_ISSUE_PATH_PATTERN = /^\/[^/]+\/[^/]+\/(?:pull|issues)\/\d+(?:\/.*)?$/;
+	const PR_OR_ISSUE_PATH_PATTERN = /^\/[^/]+\/[^/]+\/(?:(?:pull|issues)\/\d+(?:\/.*)?|issues\/new)$/;
 	function isImageLightboxPage(url) {
 		return PR_OR_ISSUE_PATH_PATTERN.test(url.pathname);
 	}
